@@ -6,7 +6,7 @@ extern "C" {
 #endif
 
 #include <stdint.h>
-#include "wizchip_conf.h"
+#include "../../Ethernet/wizchip_conf.h"
 
 /* Loopback test debug message printout enable */
 #if 0

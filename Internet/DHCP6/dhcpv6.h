@@ -51,7 +51,7 @@
 #else
 #include "W6100.h"
 #endif
-#include "socket.h"
+#include "../../Ethernet/socket.h"
 
 #if (_WIZCHIP_ == W6100)
 

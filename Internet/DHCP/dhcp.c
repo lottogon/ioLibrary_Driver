@@ -50,7 +50,7 @@
 //
 //*****************************************************************************
 
-#include "socket.h"
+#include "../../Ethernet/socket.h"
 #include "dhcp.h"
 
 /* If you want to display debug & processing message, Define _DHCP_DEBUG_ in dhcp.h */
@@ -667,7 +667,7 @@ int8_t parseDHCPMSG(void) {
     uint8_t opt_len;
 #if 1
     // 20231019 taylor
-    uint8_t addr_len;
+    uint8_t addr_len=0;
 #endif
 
     if ((len = getSn_RX_RSR(DHCP_SOCKET)) > 0) {

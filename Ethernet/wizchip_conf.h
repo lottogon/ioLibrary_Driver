@@ -65,18 +65,18 @@ extern "C" {
          ex> <code> #define \_WIZCHIP_      W5500 </code>
 */
 
-#define W5100						5100
-#define W5100S						5100+5
-#define W5200						5200
-#define W5300						5300
+//#define W5100						5100
+//#define W5100S						5100+5
+//#define W5200						5200
+//#define W5300						5300
 #define W5500						5500
-#define W6100						6100
-#define W6300                 6300
+//#define W6100						6100
+//#define W6300                 6300
 
 
 #ifndef _WIZCHIP_
 // NOTE_LIHAN: Some sections of this code are not yet fully defined.
-#define _WIZCHIP_                      W6300   // W5100, W5100S, W5200, W5300, W5500, 6300
+#define _WIZCHIP_                     W5500 //W6300   // W5100, W5100S, W5200, W5300, W5500, 6300
 #endif
 
 //

@@ -18,6 +18,7 @@
 #ifndef MQTTSUBSCRIBE_H_
 #define MQTTSUBSCRIBE_H_
 
+#include "MQTTPacket.h"
 #if !defined(DLLImport)
 #define DLLImport
 #endif

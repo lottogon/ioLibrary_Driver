@@ -42,7 +42,7 @@
 //*****************************************************************************
 
 #include <stdint.h>
-#include "wizchip_conf.h"
+#include "../wizchip_conf.h"
 
 #if _WIZCHIP_ == 5300
 

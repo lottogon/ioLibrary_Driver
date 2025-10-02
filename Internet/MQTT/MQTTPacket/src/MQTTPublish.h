@@ -18,6 +18,7 @@
 #ifndef MQTTPUBLISH_H_
 #define MQTTPUBLISH_H_
 
+#include "MQTTPacket.h"
 #if !defined(DLLImport)
 #define DLLImport
 #endif

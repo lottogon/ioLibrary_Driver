@@ -52,7 +52,7 @@
 #include <string.h>
 #include <stdlib.h>
 
-#include "socket.h"
+#include "../../Ethernet/socket.h"
 #include "dns.h"
 
 #ifdef _DNS_DEBUG_
@@ -533,7 +533,7 @@ int8_t DNS_run(uint8_t * dns_ip, uint8_t * name, uint8_t * ip_from_dns) {
     dns_1s_tick = 0;
 #if 1
     // 20231019 taylor
-    uint8_t addr_len;
+    uint8_t addr_len=0;
 #endif
 
     // Socket open

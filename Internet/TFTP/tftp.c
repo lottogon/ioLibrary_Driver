@@ -8,7 +8,7 @@
 /* Includes -----------------------------------------------------*/
 #include <string.h>
 #include "tftp.h"
-#include "socket.h"
+#include "../../Ethernet/socket.h"
 #include "netutil.h"
 
 /* define -------------------------------------------------------*/

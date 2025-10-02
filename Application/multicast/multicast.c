@@ -1,8 +1,9 @@
 #include "multicast.h"
 #include <stdio.h>
-#include "socket.h"
-#include "wizchip_conf.h"
-
+//#include "socket.h"
+//#include "wizchip_conf.h"
+#include "../../Ethernet/socket.h"
+#include "../../Ethernet/wizchip_conf.h"
 
 int32_t multicast_loopback(uint8_t sn, uint8_t* buf, uint8_t* multicast_ip, uint16_t multicast_port) {
     int32_t  ret;
@@ -11,7 +12,7 @@ int32_t multicast_loopback(uint8_t sn, uint8_t* buf, uint8_t* multicast_ip, uint
     uint16_t destport, port = 3000;
 #if 1
     // 20231019 taylor
-    uint8_t addr_len;
+    uint8_t addr_len =0 ;
 #endif
 
     switch (getSn_SR(sn)) {
@@ -88,7 +89,7 @@ int32_t multicast_recv(uint8_t sn, uint8_t* buf, uint8_t* multicast_ip, uint16_t
     uint16_t destport;
 #if 1
     // 20231019 taylor
-    uint8_t addr_len;
+    uint8_t addr_len =0;
 #endif
 
     switch (getSn_SR(sn)) {

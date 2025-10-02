@@ -5,6 +5,10 @@
 extern "C" {
 #endif
 
+#include <stdint.h>
+#include <stddef.h>
+#include <stdbool.h>
+    
 // SNMP Debug Message (dump) Enable
 #define _SNMP_DEBUG_
 

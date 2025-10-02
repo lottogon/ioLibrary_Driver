@@ -42,7 +42,7 @@
 #else
 #include "w6100.h"
 #endif
-#include "socket.h"
+#include "../../Ethernet/socket.h"
 #if 1
 // 20231020 taylor
 #include "../DHCP6/dhcpv6.h"

@@ -18,6 +18,8 @@
 #ifndef MQTTCONNECT_H_
 #define MQTTCONNECT_H_
 
+#include "MQTTPacket.h"
+
 #if !defined(DLLImport)
 #define DLLImport
 #endif

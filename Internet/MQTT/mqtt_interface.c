@@ -41,8 +41,8 @@
 //*****************************************************************************
 
 #include "mqtt_interface.h"
-#include "wizchip_conf.h"
-#include "socket.h"
+#include "../../Ethernet/wizchip_conf.h"
+#include "../../Ethernet/socket.h"
 
 unsigned long MilliTimer;
 

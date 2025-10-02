@@ -2,8 +2,8 @@
 #include <string.h>
 #include <stdlib.h>
 
-#include "socket.h"
-#include "wizchip_conf.h"
+#include "../../Ethernet/socket.h"
+#include "../../Ethernet/wizchip_conf.h"
 
 #include "httpServer.h"
 #include "httpParser.h"
